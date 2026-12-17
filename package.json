@@ -34,7 +34,7 @@
     "firebase-tools": "^15.34.2",
     "oxlint": "1.90.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.0.5"
   },
